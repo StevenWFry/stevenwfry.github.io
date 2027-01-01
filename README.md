@@ -31,3 +31,28 @@ Static personal website hosted on GitHub Pages.
 - Rebuild SQL guide pages after changing SQL markdown notes:
   `python scripts/build_sql_guide.py`
 
+
+## App portfolio (September 2026)
+
+The root homepage leads with the apps; writing, guides, experiments, the terminal
+easter egg and the opt-in visitor panel retain their existing URLs and behavior.
+The app-facing pages share `assets/css/portfolio.css` and remain plain static HTML.
+
+- `/apps/` — app directory
+- `/wattdeck/` — WattDeck overview; support/privacy and `/ic4workout/` redirects stay in place
+- `/apps/acls-simulator/` — ACLS iOS adaptation overview
+- `/apps/osce-sim/` — OSCE iOS adaptation overview
+
+**Authorship matters:** Steven created WattDeck. His brother created the two
+medical apps for Android; Steven is adapting them for iOS. Preserve this distinction
+in visible copy, metadata and future launch materials. Medical app pages must not
+claim Steven created the original apps or their clinical content.
+
+App status and summary copy are maintained in the homepage, directory and product
+pages. Keep them aligned when a release changes. Add only verified App Store links.
+App icons are copied from their iOS projects; the ACLS image is a development-build
+iPad screenshot. No invented product screenshots are used.
+
+Continue using `scripts/posts.json` and `scripts/build_site_indexes.py` for the
+homepage writing regions, RSS and sitemap. Newly indexable app pages belong in the
+manifest's `pages` list. GitHub Pages still publishes the root of `master`.

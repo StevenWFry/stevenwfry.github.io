@@ -91,7 +91,7 @@ def build_sitemap(site, posts, pages):
 
 
 def build_featured(post):
-    label = "★ Latest guide" if post["type"] == "guide" else "★ Latest post"
+    label = "Latest guide" if post["type"] == "guide" else "Latest post"
     tags = "".join(
         f'\n        <span class="tag">{escape(t)}</span>'
         for t in post.get("tags", [post["tag"]])

@@ -2,7 +2,7 @@
   "site": {
     "url": "https://swf.wtf",
     "title": "swf.wtf",
-    "description": "I tinker with Linux and write about it. Guides and build logs on Linux, Git, Neovim, tmux, Python, SQL, and AI-assisted development."
+    "description": "WattDeck by Steven Fry, iOS adaptations of his brother’s Android medical training apps, and writing on Linux and development."
   },
   "posts": [
     {
@@ -168,12 +168,14 @@
     }
   ],
   "pages": [
-    { "loc": "/", "lastmod": "2026-07-02" },
+    { "loc": "/", "lastmod": "2026-09-09" },
     { "loc": "/about.html", "lastmod": "2026-07-01" },
     { "loc": "/now.html", "lastmod": "2026-07-01" },
     { "loc": "/blog/", "lastmod": "2026-02-26" },
     { "loc": "/guides/", "lastmod": "2026-07-02" },
-    { "loc": "/apps/", "lastmod": "2026-03-14" },
+    { "loc": "/apps/", "lastmod": "2026-09-09" },
+    { "loc": "/apps/acls-simulator/", "lastmod": "2026-09-09" },
+    { "loc": "/apps/osce-sim/", "lastmod": "2026-09-09" },
     { "loc": "/pirate-copilot/", "lastmod": "2026-02-26" },
     { "loc": "/demo/", "lastmod": "2026-07-02" },
     { "loc": "/arcade/", "lastmod": "2026-07-02" },

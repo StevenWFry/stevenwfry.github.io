@@ -2,97 +2,174 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WattDeck — Indoor Cycling Dashboard</title>
-<meta name="description" content="WattDeck is an iPhone app for Bluetooth FTMS indoor bikes that shows the live power, cadence and heart rate data Apple’s Workout app misses.">
+<title>WattDeck — Indoor Cycling Dashboard | swf.wtf</title>
+<meta name="description" content="Live ride metrics, graphs and on-device history for Bluetooth FTMS indoor bikes. An independent iPhone app by Steven Fry.">
 <link rel="canonical" href="https://swf.wtf/wattdeck/">
-<meta property="og:title" content="WattDeck — Indoor Cycling Dashboard">
-<meta property="og:description" content="Live power, cadence, speed and heart rate from your Bluetooth FTMS indoor bike, with on-device ride history and Apple Health export.">
-<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="WattDeck — Indoor Cycling Dashboard | swf.wtf">
+<meta property="og:description" content="Live ride metrics, graphs and on-device history for Bluetooth FTMS indoor bikes. An independent iPhone app by Steven Fry.">
 <meta property="og:url" content="https://swf.wtf/wattdeck/">
-<link rel="stylesheet" href="/assets/css/site.css">
-<link rel="stylesheet" href="/assets/css/about.css">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://swf.wtf/assets/img/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://swf.wtf/assets/img/og-default.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=20260702">
+<link rel="stylesheet" href="/assets/css/portfolio.css?v=20270101">
 </head>
-<body data-konami="true">
+<body class="portfolio-page" data-konami="true">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="portfolio-shell">
+  <nav class="portfolio-nav" aria-label="Main navigation">
+    <a class="brand" href="/">swf<span>.wtf</span></a>
+    <div>
+      <a href="/apps/" aria-current="page">Apps</a>
+      <a href="/#writing">Writing</a>
+      <a href="/about.html">About</a>
+      <a href="mailto:steven@swf.wtf">Contact</a>
+    </div>
+  </nav>
 
-<div class="cursor" id="cursor"></div>
+  <main id="main">
+    <header class="product-hero">
+      <div>
+        <a class="breadcrumb" href="/apps/"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg> All apps</a>
+        <div class="product-meta-row">
+          <p class="eyebrow">Indoor cycling · iPhone · iOS 17+</p>
+          <span class="status status--active">In review</span>
+        </div>
+        <h1>WattDeck</h1>
+        <h2>Live power, cadence, and heart rate for Bluetooth FTMS indoor bikes</h2>
+        <p class="intro">Connect a standard FTMS indoor bike to follow power, cadence, speed, and heart rate as you ride. Review the complete session afterwards, right on your iPhone.</p>
+        <div class="portfolio-actions">
+          <a class="action primary" href="#features">See features <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+          <a class="action" href="/wattdeck/support/">Support</a>
+        </div>
+      </div>
 
-<div class="terminal-bar">
-  <div class="terminal-dots">
-    <div class="dot dot-r"></div>
-    <div class="dot dot-y"></div>
-    <div class="dot dot-g"></div>
-  </div>
-  <div class="terminal-title">wattdeck — app page — bash — 220×52</div>
-  <a href="/apps/" class="terminal-back">← apps</a>
-  <div class="terminal-cmd">q to quit <span class="blink">▋</span></div>
+      <aside class="instrument-panel" aria-label="Illustrative WattDeck live ride readout">
+        <div class="instrument-head">
+          <div class="instrument-id">
+            <img class="product-icon" src="/assets/img/apps/wattdeck-icon.png" alt="WattDeck app icon" width="36" height="36">
+            <div>
+              <div class="instrument-title">Indoor ride</div>
+              <div class="instrument-sub">FTMS · Live session</div>
+            </div>
+          </div>
+          <span class="instrument-clock">34:18</span>
+        </div>
+
+        <div class="ride-primary">
+          <div>
+            <div class="ride-metric-label">Power</div>
+            <div class="ride-watts"><strong>218</strong><span>W</span></div>
+          </div>
+          <div class="ride-zone">
+            <strong>Zone 3</strong>
+            <span>Avg 204 W</span>
+          </div>
+        </div>
+
+        <div class="ride-chart">
+          <svg viewBox="0 0 360 96" fill="none" role="img" aria-label="Power and cadence chart over the last five minutes">
+            <line x1="0" y1="20" x2="360" y2="20" stroke="rgba(237,241,245,0.06)" stroke-width="1"/>
+            <line x1="0" y1="48" x2="360" y2="48" stroke="rgba(237,241,245,0.06)" stroke-width="1"/>
+            <line x1="0" y1="76" x2="360" y2="76" stroke="rgba(237,241,245,0.06)" stroke-width="1"/>
+            <path d="M0 64 C28 62 44 58 72 56 C100 54 122 50 152 51 C180 52 204 48 232 45 C260 42 292 46 320 43 C334 41 344 42 354 40" stroke="rgba(162,173,185,0.4)" stroke-width="1.25" stroke-dasharray="3 3" stroke-linecap="round"/>
+            <path d="M0 68 C24 64 42 46 68 44 C94 42 114 54 140 48 C166 42 184 26 212 24 C238 22 254 36 280 32 C306 28 324 22 354 20" stroke="#18d68b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="354" cy="20" r="3" fill="#18d68b"/>
+          </svg>
+          <div class="ride-chart-axis">
+            <span>-5m</span>
+            <span>-3m</span>
+            <span>-1m</span>
+            <span>Now</span>
+          </div>
+        </div>
+
+        <div class="ride-stats">
+          <div class="ride-stat">
+            <div class="ride-metric-label">Cadence</div>
+            <div class="ride-stat-value">86<span>rpm</span></div>
+          </div>
+          <div class="ride-stat">
+            <div class="ride-metric-label">Heart rate</div>
+            <div class="ride-stat-value">152<span>bpm</span></div>
+          </div>
+          <div class="ride-stat">
+            <div class="ride-metric-label">Distance</div>
+            <div class="ride-stat-value">18.4<span>km</span></div>
+          </div>
+        </div>
+
+        <div class="instrument-foot">
+          <span>Power correction 1.00×</span>
+          <span>On-device · Apple Health</span>
+        </div>
+      </aside>
+    </header>
+
+    <div id="features">
+      <section class="product-section">
+        <h2>What you can do</h2>
+        <div class="feature-grid">
+          <div>
+            <h3>Follow your effort</h3>
+            <p>See power, cadence, speed, heart rate, elapsed time, distance, and calories on the live dashboard.</p>
+          </div>
+          <div>
+            <h3>See the pattern</h3>
+            <p>Watch power, cadence, and heart rate on live graphs, then revisit a completed ride with its full recording.</p>
+          </div>
+          <div>
+            <h3>Keep your training together</h3>
+            <p>Save completed rides to Apple Health as indoor cycling workouts, with distance, active energy, and heart-rate samples.</p>
+          </div>
+          <div>
+            <h3>Adjust the readings</h3>
+            <p>Use power correction to scale an estimated bike reading against a known-good meter.</p>
+          </div>
+          <div>
+            <h3>Set your own zones</h3>
+            <p>Choose heart-rate zone thresholds that suit your training.</p>
+          </div>
+          <div>
+            <h3>Keep it on your device</h3>
+            <p>No account or sign-in. Ride history stays on your iPhone, with optional export to Apple Health.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="product-section">
+      <h2>Will it work with my bike?</h2>
+      <p>WattDeck works with indoor bikes that broadcast Indoor Bike Data through the standard Bluetooth Fitness Machine Service (FTMS). Check your bike’s documentation for FTMS support; Bluetooth alone doesn’t guarantee compatibility.</p>
+      <p>The available metrics depend on what your bike broadcasts. Distance and elapsed time can be estimated locally when the bike omits them. Heart rate can come from your bike or a standard Bluetooth heart-rate monitor.</p>
+    </section>
+
+    <section class="product-section">
+      <h2>Availability &amp; support</h2>
+      <p>WattDeck is in App Store review. A download link will be added here when it’s available.</p>
+      <div class="portfolio-actions">
+        <a class="action" href="/wattdeck/support/">Get support</a>
+        <a class="action" href="/wattdeck/privacy/">Privacy policy</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="portfolio-footer">
+    <span class="footer-id">swf<span>.wtf</span> · Steven Fry</span>
+    <div class="footer-nav">
+      <a href="/apps/">Apps</a>
+      <a href="/wattdeck/support/">Support</a>
+      <a href="/wattdeck/privacy/">Privacy</a>
+      <a href="/#writing">Writing</a>
+      <a href="mailto:steven@swf.wtf">Contact</a>
+    </div>
+  </footer>
 </div>
-
-<div class="manpage">
-  <div class="man-header">
-    <span class="man-header-left">wattdeck(1)</span>
-    <span class="man-header-center">Indoor Cycling Dashboard</span>
-    <span class="man-header-right">wattdeck(1)</span>
-  </div>
-
-  <div class="section">
-    <div class="section-title">Name</div>
-    <div class="synopsis"><span class="cmd">WattDeck</span> — Bluetooth FTMS dashboard for indoor bikes</div>
-  </div>
-
-  <div class="section">
-    <div class="section-title">What It Is</div>
-    <div class="man-body">
-      <p>WattDeck is an iPhone app for indoor cycling bikes that speak Bluetooth FTMS. It surfaces the ride data Apple’s Workout app does not read from FTMS — above all, live power.</p>
-      <p>During a ride it shows power, cadence, speed, heart rate, elapsed time, distance and calories, and charts power, cadence and heart rate as you go. Finished rides are stored on the device and can be written to Apple Health.</p>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="section-title">Compatibility</div>
-    <div class="man-body">
-      <p>WattDeck works with indoor bikes that broadcast the standard Bluetooth Fitness Machine Service (FTMS) for Indoor Bike Data. Most modern connected spin bikes do.</p>
-      <p>What you see depends on what your bike actually advertises. Bikes that omit distance or elapsed time from their FTMS packets are handled by estimating those locally during a workout.</p>
-      <p>Heart rate is read from the bike, or from any standard Bluetooth heart rate monitor.</p>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="section-title">Features</div>
-    <div class="def-list">
-      <div class="def-item"><div class="def-term">Live ride metrics</div><div class="def-desc">Power, cadence, speed, heart rate, elapsed time, distance and calories in a high-contrast workout dashboard.</div></div>
-      <div class="def-item"><div class="def-term">Live graphs</div><div class="def-desc">Power, cadence and heart rate charted across the last few minutes of the ride, so you can see your effort as a shape rather than a number.</div></div>
-      <div class="def-item"><div class="def-term">Ride history</div><div class="def-desc">Every ride is kept on the device with its full recording, not just totals. Open a past ride to see the whole session charted from start to finish.</div></div>
-      <div class="def-item"><div class="def-term">Apple Health export</div><div class="def-desc">Save completed rides to Apple Health as indoor cycling workouts, including duration, distance, active energy and heart-rate samples.</div></div>
-      <div class="def-item"><div class="def-term">Power correction</div><div class="def-desc">Consumer bikes estimate power rather than measuring it, and many read high. A correction slider scales the readings to match a known-good meter.</div></div>
-      <div class="def-item"><div class="def-term">Heart-rate zones</div><div class="def-desc">Set your own zone thresholds instead of accepting fixed defaults.</div></div>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="section-title">Privacy</div>
-    <div class="man-body">
-      <p>No account, no sign-in, no server. WattDeck has no network access at all — your rides live on your device and in Apple Health, and nowhere else.</p>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="section-title">Support</div>
-    <div class="see-also">
-      <a href="/wattdeck/support/">Support page</a><br>
-      <a href="/wattdeck/privacy/">Privacy Policy</a><br>
-      <a href="mailto:steven@swf.wtf">steven@swf.wtf</a>
-    </div>
-  </div>
-
-  <div class="man-footer">
-    <span>swf.wtf</span>
-    <span>September 2026</span>
-    <span>wattdeck(1)</span>
-  </div>
-</div>
-
-<script defer src="/assets/js/site.js"></script>
+<script defer src="/assets/js/site.js?v=20260702"></script>
 </body>
 </html>

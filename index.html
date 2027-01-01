@@ -4,85 +4,97 @@
 <meta charset="UTF-8">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>swf.wtf</title>
-<meta name="description" content="I tinker with Linux and write about it.">
-<!-- SEO META START --> <link rel="canonical" href="https://swf.wtf/"> <meta property="og:title" content="swf.wtf"> <meta property="og:description" content="I tinker with Linux and write about it."> <meta property="og:type" content="website"> <meta property="og:url" content="https://swf.wtf/"> <meta property="og:image" content="https://swf.wtf/assets/img/og-default.png"> <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="swf.wtf"> <meta name="twitter:description" content="I tinker with Linux and write about it."> <meta name="twitter:image" content="https://swf.wtf/assets/img/og-default.png"> <meta name="twitter:site" content="@swfwtf"> <!-- SEO META END --> <!-- SEO STRUCTURED DATA START --> <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"swf.wtf","url":"https://swf.wtf/","description":"I tinker with Linux and write about it."}</script> <!-- SEO STRUCTURED DATA END -->
+<title>swf.wtf — Independent iPhone &amp; iPad Apps</title>
+<meta name="description" content="WattDeck by Steven Fry, plus iOS adaptations of his brother’s Android medical training apps, ACLS Simulator and OSCE Sim.">
+<!-- SEO META START --> <link rel="canonical" href="https://swf.wtf/"> <meta property="og:title" content="swf.wtf"> <meta property="og:description" content="WattDeck by Steven Fry, plus iOS adaptations of his brother’s Android medical training apps, ACLS Simulator and OSCE Sim."> <meta property="og:type" content="website"> <meta property="og:url" content="https://swf.wtf/"> <meta property="og:image" content="https://swf.wtf/assets/img/og-default.png"> <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="swf.wtf"> <meta name="twitter:description" content="WattDeck by Steven Fry, plus iOS adaptations of his brother’s Android medical training apps, ACLS Simulator and OSCE Sim."> <meta name="twitter:image" content="https://swf.wtf/assets/img/og-default.png"> <meta name="twitter:site" content="@swfwtf"> <!-- SEO META END --> <!-- SEO STRUCTURED DATA START --> <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"swf.wtf","url":"https://swf.wtf/","description":"WattDeck by Steven Fry, plus iOS adaptations of his brother’s Android medical training apps, ACLS Simulator and OSCE Sim."}</script> <!-- SEO STRUCTURED DATA END -->
 <link rel="alternate" type="application/rss+xml" title="swf.wtf" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css?v=20260702">
-<link rel="stylesheet" href="/assets/css/index.css?v=20260702">
+<link rel="stylesheet" href="/assets/css/portfolio.css?v=20270101">
 </head>
-<body data-konami="true">
+<body class="portfolio-home" data-konami="true"><a class="skip-link" href="#main">Skip to content</a>
 
 <div class="cursor" id="cursor"></div>
 
 <div class="container">
-  <header>
-    <div class="site-tag">swf.wtf</div>
-
-    <h1 class="hero-name">
-      <span id="swf-s">Steven</span><br>
-      <span id="swf-w">William</span><br>
-      <span id="swf-f">Fry</span><span class="wtf">.</span>
-      <span class="domain">// swf.wtf</span>
-    </h1>
-
-    <p class="hero-bio">
-      Terminal maximalist. Currently: Arch on Linux, macOS + iTerm2 on the desktop, shipping iOS apps. Occasional chaos agent.
-    </p>
-
-    <div class="hero-cta">
-      <a href="#writing" class="btn btn-primary">↓ Browse writing</a>
-    </div>
-
-    <div class="hero-links footer-links">
-      <a href="#writing">writing</a>
-      <a href="/guides/">guides</a>
-      <a href="/apps/">apps</a>
-      <a href="/now.html">/now</a>
-      <a href="/about.html">about</a>
-      <a href="/feed.xml">rss</a>
-      <a href="mailto:steven@swf.wtf">contact</a>
+<nav class="portfolio-nav" aria-label="Main navigation">
+  <a class="brand" href="/">swf<span>.wtf</span></a>
+  <div>
+    <a href="/apps/">Apps</a>
+    <a href="/#writing">Writing</a>
+    <a href="/about.html">About</a>
+    <a href="mailto:steven@swf.wtf">Contact</a>
+  </div>
+</nav>
+<main id="main">
+  <header class="portfolio-hero">
+    <p class="eyebrow">Steven Fry · Independent iOS apps &amp; writing</p>
+    <h1>iOS apps for indoor cycling and clinical practice</h1>
+    <p class="intro">I build WattDeck for Bluetooth indoor bikes and adapt my brother’s Android medical training apps, ACLS Simulator and OSCE Sim, for iPhone and iPad.</p>
+    <div class="portfolio-actions">
+      <a class="action primary" href="#apps">Explore the apps <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      <a class="action" href="/about.html">About me</a>
     </div>
   </header>
 
-  <!-- Ticker -->
-  <div class="ticker">
-    <div class="ticker-inner">
-      <span class="ticker-item"><span>$</span>pacman -Syu</span>
-      <span class="ticker-item"><span>//</span>macOS + iTerm2 on the desktop</span>
-      <span class="ticker-item"><span>$</span>nvim ~/.zshrc</span>
-      <span class="ticker-item"><span>//</span>Arch, The Arch Way</span>
-      <span class="ticker-item"><span>$</span>git push origin main</span>
-      <span class="ticker-item"><span>//</span>swf.wtf — yes, the initials</span>
-      <span class="ticker-item"><span>//</span><a href="/guides/linux-downloads/">linux downloads</a></span>
-      <span class="ticker-item"><span>$</span>xcodebuild -scheme WattDeck</span>
-      <span class="ticker-item"><span>//</span>powered by curiosity</span>
-      <span class="ticker-item"><span>$</span>press ` to open a terminal</span>
-      <!-- duplicate for seamless loop -->
-      <span class="ticker-item"><span>$</span>pacman -Syu</span>
-      <span class="ticker-item"><span>//</span>macOS + iTerm2 on the desktop</span>
-      <span class="ticker-item"><span>$</span>nvim ~/.zshrc</span>
-      <span class="ticker-item"><span>//</span>Arch, The Arch Way</span>
-      <span class="ticker-item"><span>$</span>git push origin main</span>
-      <span class="ticker-item"><span>//</span>swf.wtf — yes, the initials</span>
-      <span class="ticker-item"><span>//</span><a href="/guides/linux-downloads/">linux downloads</a></span>
-      <span class="ticker-item"><span>$</span>xcodebuild -scheme WattDeck</span>
-      <span class="ticker-item"><span>//</span>powered by curiosity</span>
-      <span class="ticker-item"><span>$</span>press ` to open a terminal</span>
+  <section class="app-collection" id="apps" aria-labelledby="apps-heading">
+    <div class="collection-heading">
+      <h2 id="apps-heading">Apps</h2>
+      <a href="/apps/">All apps &amp; support <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
-  </div>
+    <div class="product-grid">
+      <article class="product-card">
+        <div class="product-top">
+          <img class="product-icon" src="/assets/img/apps/wattdeck-icon.png" alt="" width="56" height="56">
+          <span class="status status--active">In review</span>
+        </div>
+        <p class="product-category">Indoor cycling · iPhone</p>
+        <h3>WattDeck</h3>
+        <p class="product-credit">Created by Steven Fry</p>
+        <p class="product-summary">Your bike’s data, all in view. Follow power, cadence, and heart rate live, then look back at the full ride.</p>
+        <ul class="product-tags"><li>Bluetooth FTMS</li><li>Apple Health</li></ul>
+        <a class="product-link" href="/wattdeck/">Explore WattDeck <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </article>
+
+      <article class="product-card">
+        <div class="product-top">
+          <span class="product-icon clinical-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h6l2.5-7 4 14 3-9.5 2 2.5H29"/></svg></span>
+          <span class="status">Pre-release</span>
+        </div>
+        <p class="product-category">Clinical training · iPhone &amp; iPad</p>
+        <h3>ACLS Simulator</h3>
+        <p class="product-credit">Android original by my brother · iOS adaptation by Steven Fry</p>
+        <p class="product-summary">Practise the next decision. Work through cardiac emergencies with guided lessons, a live monitor, and a review of your actions.</p>
+        <ul class="product-tags"><li>Guided lessons</li><li>Scenario practice</li></ul>
+        <a class="product-link" href="/apps/acls-simulator/">Explore ACLS Simulator <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </article>
+
+      <article class="product-card">
+        <div class="product-top">
+          <img class="product-icon product-icon--light" src="/assets/img/apps/osce-icon.png" alt="" width="56" height="56">
+          <span class="status status--active">On the App Store</span>
+        </div>
+        <p class="product-category">Clinical training · iPhone</p>
+        <h3>OSCE Sim</h3>
+        <p class="product-credit">Android original by my brother · iOS adaptation by Steven Fry</p>
+        <p class="product-summary">Rehearse the patient encounter. Take a history, perform an examination, and explain your reasoning before reviewing your performance.</p>
+        <ul class="product-tags"><li>Patient cases</li><li>On-device speech</li></ul>
+        <a class="product-link" href="/apps/osce-sim/">Explore OSCE Sim <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </article>
+    </div>
+    <p class="training-note">ACLS Simulator and OSCE Sim are educational tools, not for clinical decision-making or patient care.</p>
+  </section>
 
   <!-- Writing section -->
   <section class="section" id="writing">
-    <div class="section-label">Latest writing</div>
+    <h2 class="section-label">Writing &amp; build notes</h2>
 
     <!-- Featured post + list below are generated from scripts/posts.json
          by scripts/build_site_indexes.py — edit the manifest, not this HTML. -->
     <!-- BUILD:FEATURED START -->
     <a href="/blog/fable-arcade-game/" class="post-featured">
-      <div class="post-featured-label">★ Latest post</div>
+      <div class="post-featured-label">Latest post</div>
       <div class="post-featured-title">The model is still leaving, so we made an arcade game</div>
       <div class="post-featured-excerpt">
         Day two of the Fable 5 farewell tour: KILL -9, a terminal typing defender. Rogue processes fall toward your kernel and you type their names to stop them. Combos, waves, synthesized beeps, zero dependencies.
@@ -122,69 +134,58 @@
       </a>
     </div>
     <!-- BUILD:POSTLIST END -->
-    <a href="/guides/" class="post-see-all">see all posts →</a>
+    <div class="section-actions">
+      <a href="/blog/" class="post-see-all">More writing <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a href="/guides/" class="post-see-all">Browse the guides <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
   </section>
 
   <!-- Links / projects -->
-  <section class="section" style="padding-top: 0;">
-    <div class="section-label">Projects & links</div>
-
-    <!-- Apps -->
-    <div class="links-group">
-      <div class="links-group-label">Apps</div>
-      <div class="links-grid">
-        <a href="/apps/" class="link-card link-card--apps featured-project">
-          <div class="link-icon">📡</div>
-          <div>
-            <div class="link-info-name">iOS Apps</div>
-            <div class="link-info-desc">WattDeck, plus two medical training simulators</div>
-          </div>
-        </a>
-      </div>
-    </div>
+  <section class="section">
+    <h2 class="section-label">Experiments &amp; elsewhere</h2>
 
     <!-- Projects -->
     <div class="links-group">
-      <div class="links-group-label">Projects</div>
+      <h3 class="links-group-label">Projects</h3>
       <div class="links-grid">
-        <a href="/demo/" class="link-card featured-project">
-          <div class="link-icon">👾</div>
-          <div>
+        <a href="/demo/" class="link-card">
+          <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m10 8 4 2-4 2V8Z"/></svg></span>
+          <div class="link-info">
             <div class="link-info-name">FABLE//5 — a farewell demo</div>
             <div class="link-info-desc">Demoscene intro: plasma, chiptune, 320×180, zero dependencies. Sound on</div>
           </div>
         </a>
         <a href="/arcade/" class="link-card">
-          <div class="link-icon">💀</div>
-          <div>
+          <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg></span>
+          <div class="link-info">
             <div class="link-info-name">KILL -9 — arcade</div>
             <div class="link-info-desc">Terminal typing defender. Type the rogue processes before they reach your kernel</div>
           </div>
         </a>
-        <a href="/guides/fedora-setup/" class="link-card featured-project">
-          <div class="link-icon">⚡</div>
-          <div>
+        <a href="/guides/fedora-setup/" class="link-card">
+          <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></span>
+          <div class="link-info">
             <div class="link-info-name">Fedora 43 × Omakub Setup Guide</div>
             <div class="link-info-desc">Interactive checklist — terminal, GNOME theming, apps, dotfiles</div>
           </div>
         </a>
         <a href="/guides/hyprland-base-arch/" class="link-card">
-          <div class="link-icon">🪟</div>
-          <div>
+          <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span>
+          <div class="link-info">
             <div class="link-info-name">Hyprland on Base Arch Linux</div>
             <div class="link-info-desc">From base Arch install to a usable Wayland desktop</div>
           </div>
         </a>
         <a href="/pirate-copilot/" class="link-card">
-          <div class="link-icon">🏴‍☠️</div>
-          <div>
+          <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span>
+          <div class="link-info">
             <div class="link-info-name">Pirate Copilot</div>
             <div class="link-info-desc">My first GitHub Copilot experiment</div>
           </div>
         </a>
         <a href="/cheatsheets/Claude-Code-cheatsheet.jpeg" class="link-card">
-          <div class="link-icon">📋</div>
-          <div>
+          <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 13H8"/><path d="M16 17H8"/><path d="M16 13h-2"/></svg></span>
+          <div class="link-info">
             <div class="link-info-name">Claude Code Cheatsheet</div>
             <div class="link-info-desc">Quick command reference image</div>
           </div>
@@ -194,100 +195,114 @@
 
     <!-- Guides -->
     <div class="links-group">
-      <div class="links-group-label">Guides</div>
-      <div class="links-grid">
-        <a href="/guides/" class="link-card featured-project">
-          <div class="link-icon">📖</div>
-          <div>
-            <div class="link-info-name">Browse all guides →</div>
-            <div class="link-info-desc">Linux, Git, Neovim, Python, Drupal, SQL, AI agents, and more</div>
+      <h3 class="links-group-label">Guides</h3>
+      <div class="links-grid links-grid--single">
+        <a href="/guides/" class="link-card link-card--row">
+          <div class="link-card-main">
+            <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+            <div class="link-info">
+              <div class="link-info-name">Browse all guides</div>
+              <div class="link-info-desc">Linux, Git, Neovim, Python, Drupal, SQL, AI agents, and Linux downloads</div>
+            </div>
           </div>
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
       </div>
     </div>
 
     <!-- Elsewhere -->
     <div class="links-group">
-      <div class="links-group-label">Elsewhere</div>
-      <div class="links-grid">
+      <h3 class="links-group-label">Elsewhere</h3>
+      <div class="links-grid links-grid--elsewhere">
         <a href="https://github.com/StevenWFry" class="link-card">
-          <div class="link-icon">🐙</div>
-          <div>
+          <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+          <div class="link-info">
             <div class="link-info-name">GitHub</div>
             <div class="link-info-desc">@StevenWFry</div>
           </div>
         </a>
         <a href="https://mastodon.social/@swfwtf" class="link-card">
-          <div class="link-icon">🐘</div>
-          <div>
+          <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg></span>
+          <div class="link-info">
             <div class="link-info-name">Mastodon</div>
             <div class="link-info-desc">@swfwtf</div>
           </div>
         </a>
         <a href="mailto:steven@swf.wtf" class="link-card">
-          <div class="link-icon">✉️</div>
-          <div>
+          <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+          <div class="link-info">
             <div class="link-info-name">Email</div>
             <div class="link-info-desc">steven@swf.wtf</div>
           </div>
         </a>
         <a href="/about.html" class="link-card">
-          <div class="link-icon">📄</div>
-          <div>
+          <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg></span>
+          <div class="link-info">
             <div class="link-info-name">About</div>
             <div class="link-info-desc">man swf.wtf(1)</div>
           </div>
         </a>
         <a href="/now.html" class="link-card">
-          <div class="link-icon">📍</div>
-          <div>
+          <span class="link-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+          <div class="link-info">
             <div class="link-info-name">/now</div>
-            <div class="link-info-desc">What I'm up to right now</div>
+            <div class="link-info-desc">Current focus</div>
           </div>
         </a>
       </div>
     </div>
-
   </section>
 
-  <!-- Visitor info block -->
-  <div class="nf-card visitor-card">
-    <div class="nf-inner visitor-inner">
-      <div class="visitor-top">
-        <div class="nf-head"><span class="nf-user">visitor</span><span class="nf-at">@</span><span class="nf-host">swf.wtf</span></div>
-        <button type="button" class="visitor-refresh-btn" id="visitor-refresh-btn">scan</button>
-      </div>
-      <p class="visitor-desc">Local browser signals only. IP + geolocation are looked up via two public APIs — but only if you press scan. Nothing is stored.</p>
-      <div class="visitor-lines">
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">Public IP</span><span class="nf-colon">: </span><span id="visitor-ip">[press scan]</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">Location</span><span class="nf-colon">: </span><span id="visitor-location">[press scan]</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">Coords</span><span class="nf-colon">: </span><span id="visitor-coords">[press scan]</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">Browser</span><span class="nf-colon">: </span><span id="visitor-browser">loading...</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">User Agent</span><span class="nf-colon">: </span><span id="visitor-user-agent">loading...</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">OS</span><span class="nf-colon">: </span><span id="visitor-os">loading...</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">Device</span><span class="nf-colon">: </span><span id="visitor-device">loading...</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">Language</span><span class="nf-colon">: </span><span id="visitor-language">loading...</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">Timezone</span><span class="nf-colon">: </span><span id="visitor-timezone">loading...</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">Viewport</span><span class="nf-colon">: </span><span id="visitor-viewport">loading...</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">Screen</span><span class="nf-colon">: </span><span id="visitor-screen">loading...</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">Network</span><span class="nf-colon">: </span><span id="visitor-network">loading...</span></div>
-        <div class="visitor-line nf-line"><span class="visitor-key nf-key">Posts</span><span class="nf-colon">: </span><span id="post-count">18</span></div>
-      </div>
-    </div>
-  </div>
+  <section class="maker-note">
+    <h2>Still tinkering</h2>
+    <p>When I’m not building apps, I write about Linux, development, and the things I learn along the way.</p>
+    <p class="maker-signature">
+      <button class="hero-name" type="button"><span id="swf-s">Steven</span> <span id="swf-w">William</span> <span id="swf-f">Fry</span></button>
+      <span>· macOS + Arch · Press <kbd class="keycap">`</kbd> for terminal</span>
+    </p>
+  </section>
 
-  <footer>
-    <div class="footer-sig">// swf<span>.wtf</span> — built on macOS + Arch</div>
-    <div class="footer-links">
-      <a href="#writing">writing</a>
-      <a href="/guides/">guides</a>
-      <a href="/apps/">apps</a>
-      <a href="/now.html">/now</a>
-      <a href="/about.html">about</a>
-      <a href="/feed.xml">rss</a>
-      <a href="mailto:steven@swf.wtf">contact</a>
+  <details class="visitor-details">
+    <summary>For the curious: your browser, in terminal form</summary>
+    <!-- Visitor info block -->
+    <div class="nf-card visitor-card">
+      <div class="nf-inner visitor-inner">
+        <div class="visitor-top">
+          <div class="nf-head"><span class="nf-user">visitor</span><span class="nf-at">@</span><span class="nf-host">swf.wtf</span></div>
+          <button type="button" class="visitor-refresh-btn" id="visitor-refresh-btn">Scan</button>
+        </div>
+        <p class="visitor-desc">Local browser signals only. IP and geolocation are looked up via two public APIs — only if you press Scan. Nothing is stored.</p>
+        <div class="visitor-lines">
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">Public IP</span><span class="nf-colon">: </span><span id="visitor-ip">[press scan]</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">Location</span><span class="nf-colon">: </span><span id="visitor-location">[press scan]</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">Coords</span><span class="nf-colon">: </span><span id="visitor-coords">[press scan]</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">Browser</span><span class="nf-colon">: </span><span id="visitor-browser">loading...</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">User Agent</span><span class="nf-colon">: </span><span id="visitor-user-agent">loading...</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">OS</span><span class="nf-colon">: </span><span id="visitor-os">loading...</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">Device</span><span class="nf-colon">: </span><span id="visitor-device">loading...</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">Language</span><span class="nf-colon">: </span><span id="visitor-language">loading...</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">Timezone</span><span class="nf-colon">: </span><span id="visitor-timezone">loading...</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">Viewport</span><span class="nf-colon">: </span><span id="visitor-viewport">loading...</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">Screen</span><span class="nf-colon">: </span><span id="visitor-screen">loading...</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">Network</span><span class="nf-colon">: </span><span id="visitor-network">loading...</span></div>
+          <div class="visitor-line nf-line"><span class="visitor-key nf-key">Posts</span><span class="nf-colon">: </span><span id="post-count">18</span></div>
+        </div>
+      </div>
     </div>
-  </footer>
+  </details>
+</main>
+<footer class="portfolio-footer">
+  <span class="footer-id">swf<span>.wtf</span> · Steven Fry</span>
+  <div class="footer-nav">
+    <a href="/apps/">Apps</a>
+    <a href="#writing">Writing</a>
+    <a href="/guides/">Guides</a>
+    <a href="/now.html">/now</a>
+    <a href="/about.html">About</a>
+    <a href="/feed.xml">RSS</a>
+    <a href="mailto:steven@swf.wtf">Contact</a>
+  </div>
+</footer>
 </div>
 
 <script defer src="/assets/js/site.js?v=20260702"></script>
